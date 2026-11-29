@@ -412,3 +412,10 @@ address{font-style:normal}
 .now-leasing.nl-bg-suite h2 em{color:#ecd9ad}
 .now-leasing.nl-bg-suite p{color:#fff}
 .now-leasing .nl-note{position:absolute;left:0;right:0;bottom:16px;font:500 .62rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+
+/* Suite 101: "Leased" banner */
+.leased-banner{background:#8a3f31;color:#fff;text-align:center;padding:1.3rem 1.2rem 1.4rem;margin:0 0 2rem;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.leased-banner .lb-tag{display:inline-block;font:500 .78rem/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;background:#fff;color:#8a3f31;padding:.55rem 1.1rem .55rem 1.4rem}
+.leased-banner p{margin:.8rem auto 0;max-width:44rem;color:#fff;font-size:1rem;line-height:1.6}
+.leased-banner a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.leased-banner a:hover{color:#f4e8cc}
