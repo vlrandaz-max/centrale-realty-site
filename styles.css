@@ -419,3 +419,12 @@ address{font-style:normal}
 .leased-banner p{margin:.8rem auto 0;max-width:44rem;color:#fff;font-size:1rem;line-height:1.6}
 .leased-banner a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .leased-banner a:hover{color:#f4e8cc}
+
+/* 2490 hub: leased suite card */
+.sp-card.is-leased{border-top-color:#8a3f31}
+.sp-card.is-leased .sp-img img{filter:grayscale(.55) brightness(.9)}
+.sp-card.is-leased{position:relative}
+.sp-leased{position:absolute;left:0;top:18px;z-index:2;background:#8a3f31;color:#fff;font:500 .78rem/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;padding:.7rem 1.1rem .7rem 1.3rem;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sp-card.is-leased .sp-rent{color:#8a3f31}
+.sp-grid.sp-one{grid-template-columns:repeat(auto-fit,minmax(300px,560px));justify-content:start}
+@media(max-width:700px){.sp-grid.sp-one{grid-template-columns:1fr}}
