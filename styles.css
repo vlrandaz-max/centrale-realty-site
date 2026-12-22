@@ -458,3 +458,13 @@ address{font-style:normal}
 /* tile labels: never cut off */
 @media(min-width:861px){.acc-item:not(.is-active) .acc-text{left:8px;right:8px}.acc-item:not(.is-active) .acc-label{letter-spacing:.04em;text-align:center}}
 @media(min-width:861px) and (max-width:1050px){.acc-item:not(.is-active) .acc-text{left:3px;right:3px}.acc-item:not(.is-active) .acc-label{letter-spacing:0}}
+/* homes for sale cards */
+.prose .home-cards{list-style:none;margin:0 0 2rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.home-cards li{margin:0}
+.prose .home-cards a{display:flex;flex-direction:column;height:100%;background:#fff;color:var(--ink);text-decoration:none;border-top:3px solid var(--gold)}
+.home-cards img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hc-t{display:flex;flex-direction:column;gap:.15rem;padding:1rem 1.1rem 1.2rem;font-size:.92rem;line-height:1.5;color:var(--muted)}
+.hc-t b{font:400 1.5rem/1.2 var(--serif);color:var(--ink)}
+.home-cards a:hover b{text-decoration:underline;text-underline-offset:4px}
+.hc-t .hc-p{font:500 1.25rem/1.3 var(--serif);color:var(--gold-deep)}
+@media(max-width:760px){.prose .home-cards{grid-template-columns:1fr}}
