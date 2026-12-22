@@ -52,6 +52,7 @@ ExpiresActive On
 ExpiresByType text/html "access plus 10 minutes"
 ExpiresByType text/css "access plus 1 month"
 ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/webp "access plus 1 month"
 ExpiresByType image/svg+xml "access plus 1 year"
 </IfModule>
 

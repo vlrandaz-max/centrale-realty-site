@@ -49,7 +49,8 @@ up = skipped = 0
 for full, rel in sorted(files):
     ensure_dir(rel.rpartition("/")[0])
     size = os.path.getsize(full)
-    if not FORCE:
+    # Text files are always sent: an edit can leave the size unchanged (for example a new date in sitemap.xml).
+    if not FORCE and not rel.endswith((".html", ".css", ".xml", ".txt", ".webmanifest", ".htaccess")):
         try:
             ftp.voidcmd("TYPE I")
             if ftp.size(rel) == size:
